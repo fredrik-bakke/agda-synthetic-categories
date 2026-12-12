@@ -308,7 +308,7 @@ module _ {𝓤} {A : Type 𝓤} (𝐴 : is-upper-2-segal A) where
     : {a b : A} (f g : Hom A a b)
     → (f ＝ g) ≃ (f ▵~ g)
   [＝≃▵~]←is-upper-2-segal
-    = ＝≃▵~←tgt-local src-Δ~-local←is-upper-2-segal
+    = [＝≃▵~]←src-local src-Δ~-local←is-upper-2-segal
 }
 }
 
